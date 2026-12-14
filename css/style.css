@@ -280,6 +280,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 .project-link { font-size: 0.75rem; color: var(--text-dim); transition: color 0.2s; }
 .project:hover .project-link { color: var(--accent); }
 .project h3 { font-size: 1.02rem; font-weight: 600; margin-bottom: 8px; }
+.project h3 .badge { margin-left: 4px; font-size: 0.68rem; font-weight: 400; vertical-align: 2px; color: var(--accent); border-color: var(--accent); }
 .project p { font-size: 0.88rem; color: var(--text-muted); flex: 1; margin-bottom: 18px; }
 .projects-more { display: inline-block; margin-top: 24px; font-size: 0.85rem; color: var(--text-muted); transition: color 0.2s; }
 .projects-more:hover { color: var(--accent); }
